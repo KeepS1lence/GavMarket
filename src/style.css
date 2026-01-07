@@ -1,0 +1,154 @@
+/* СБРОС */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Comic Sans MS', 'Arial', sans-serif;
+}
+
+/* ЖИВОЙ ФОН */
+body {
+  background: linear-gradient(120deg, #ffcc66, #ffb347, #ffd27f);
+  background-size: 300% 300%;
+  animation: bgMove 12s ease infinite;
+  color: #5a2e0c;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 52px;
+}
+
+.subtitle {
+  font-size: 22px;
+  margin: 10px 0 30px;
+}
+
+/* КНОПКИ */
+.btn {
+  padding: 14px 28px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 16px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn.primary {
+  background: #ff7a18;
+  color: white;
+}
+
+.btn.secondary {
+  background: white;
+  color: #ff7a18;
+}
+
+.btn:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* ГЛАВНАЯ КАРТИНКА */
+.hero-dog {
+  width: 320px;
+  max-width: 100%;
+  animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+/* ABOUT */
+.about {
+  padding: 60px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: rgba(255,255,255,0.6);
+  padding: 30px;
+  border-radius: 20px;
+  width: 220px;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: rotate(-2deg) scale(1.08);
+}
+
+.icon {
+  width: 80px;
+  margin-bottom: 15px;
+}
+
+/* ГАЛЕРЕЯ */
+.gallery {
+  padding: 60px;
+  text-align: center;
+}
+
+.images {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.gallery-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  transition: transform 0.4s;
+}
+
+.gallery-img:hover {
+  transform: scale(1.15) rotate(3deg);
+}
+
+/* КОНТАКТЫ */
+.contacts {
+  padding: 60px;
+  text-align: center;
+}
+
+.buttons {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+} 
